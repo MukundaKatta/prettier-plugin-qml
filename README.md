@@ -53,17 +53,17 @@ This plugin adds support for the QML language to Prettier.
 yarn:
 
 ```bash
-yarn add --dev prettier prettie-plugin-qml
+yarn add --dev prettier @nbazille/prettier-plugin-qml
 # or globally
-yarn global add prettier prettie-plugin-qml
+yarn global add prettier @nbazille/prettier-plugin-qml
 ```
 
 npm:
 
 ```bash
-npm install --save-dev prettier prettie-plugin-qml
+npm install --save-dev prettier @nbazille/prettier-plugin-qml
 # or globally
-npm install --global prettier prettie-plugin-qml
+npm install --global prettier @nbazille/prettier-plugin-qml
 ```
 
 ## Use
